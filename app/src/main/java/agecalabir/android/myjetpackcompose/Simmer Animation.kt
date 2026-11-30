@@ -7,21 +7,33 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 
-// Simmer Animation
+// Shimmer Animation with Dynamic Material 3 Support
 
-fun Modifier.shimmerEffect() : Modifier = composed {
+fun Modifier.shimmerEffect(
+    baseColor: Color = Color.Unspecified,
+    highlightColor: Color = Color.Unspecified
+): Modifier = composed {
+
+    val defaultBase = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.08f)
+    val defaultHighlight = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.20f)
+
+    val actualBase = if (baseColor != Color.Unspecified) baseColor else defaultBase
+    val actualHighlight = if (highlightColor != Color.Unspecified) highlightColor else defaultHighlight
+
     val shimmerColors = listOf(
-        Color(0xFFEBEBEB),
-        Color(0xFFD6D6D6),
-        Color(0xFFEBEBEB)
+        actualBase,
+        actualHighlight,
+        actualBase
     )
-    val transition = rememberInfiniteTransition(label = "SimmerTransition")
+
+    val transition = rememberInfiniteTransition(label = "ShimmerTransition")
     val translateAnim = transition.animateFloat(
         initialValue = 0f,
         targetValue = 1000f,
@@ -29,12 +41,14 @@ fun Modifier.shimmerEffect() : Modifier = composed {
             animation = tween(durationMillis = 1000, easing = FastOutSlowInEasing),
             repeatMode = RepeatMode.Restart
         ),
-        label = "SimmerTranslate"
+        label = "ShimmerTranslate"
     )
+
     val brush = Brush.linearGradient(
         colors = shimmerColors,
         start = Offset.Zero,
-        end = Offset(x = translateAnim.value,y = translateAnim.value)
+        end = Offset(x = translateAnim.value, y = translateAnim.value)
     )
+
     this.background(brush)
 }

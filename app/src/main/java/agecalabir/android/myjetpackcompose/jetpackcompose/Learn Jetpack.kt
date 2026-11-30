@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.jetpackcompose
-
+/*
 import agecalabir.android.myjetpackcompose.R
 import agecalabir.android.myjetpackcompose.R.font.batica
 import agecalabir.android.myjetpackcompose.R.font.godber
@@ -3019,7 +3019,7 @@ fun TapPagerExample() {
         }
     }
 }
-@Preview
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PullToRefreshExample(){
@@ -4701,3 +4701,5 @@ fun CoilImageLearning(){
         contentScale = ContentScale.Crop
     )
 }
+
+*/

@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.navigationpractice
-
+/*
 import android.content.Context
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
@@ -25,3 +25,5 @@ class UserDataStore(private val context: Context){
         preferences[Name_KEY] ?: "No Data Found"
     }
 }
+
+ */

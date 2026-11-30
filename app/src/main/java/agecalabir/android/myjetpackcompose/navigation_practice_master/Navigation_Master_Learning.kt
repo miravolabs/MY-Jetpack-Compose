@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.navigation_practice_master
-
+/*
 import agecalabir.android.myjetpackcompose.ui.theme.Poppins
 import android.net.Uri
 import android.os.Bundle
@@ -1631,3 +1631,4 @@ fun InvoiceReceiptScreen(voucher: InvoiceVoucher, onDismissVoucher: () -> Unit) 
         }
     }
 }
+*/

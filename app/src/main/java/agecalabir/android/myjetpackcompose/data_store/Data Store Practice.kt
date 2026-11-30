@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.data_store
-
+/*
 import agecalabir.android.myjetpackcompose.ui.theme.Poppins
 import android.app.Application
 import android.content.Context
@@ -1794,3 +1794,5 @@ fun AppOpenCountAndRatedScreen(viewModel: AppOpenCountViewModel = viewModel()){
         }
 
 }
+
+*/

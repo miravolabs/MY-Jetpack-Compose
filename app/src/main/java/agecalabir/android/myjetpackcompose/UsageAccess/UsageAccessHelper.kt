@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.UsageAccess
-
+/*
 import android.app.AppOpsManager
 import android.app.usage.UsageEvents
 import android.app.usage.UsageStatsManager
@@ -604,3 +604,5 @@ object SimpleAppTracker {
         return ForegroundAppInfo(appName, currentPkg)
     }
 }
+
+ */

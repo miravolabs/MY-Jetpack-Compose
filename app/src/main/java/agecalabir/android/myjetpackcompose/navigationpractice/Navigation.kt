@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.navigationpractice
-
+/*
 import agecalabir.android.myjetpackcompose.R
 import agecalabir.android.myjetpackcompose.jetpackcompose.wineash
 import agecalabir.android.myjetpackcompose.ui.theme.Poppins
@@ -454,3 +454,5 @@ fun FinalSummaryScreen(
         }
     }
 }
+
+ */

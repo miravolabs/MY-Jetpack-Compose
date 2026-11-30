@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.navigationpractice
-
+/*
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -60,3 +60,5 @@ class StudentFormViewModel(application: Application) : AndroidViewModel(applicat
         _uiState.value= StudentUIState()
     }
 }
+
+ */

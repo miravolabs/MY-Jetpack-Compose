@@ -1,5 +1,5 @@
 package agecalabir.android.myjetpackcompose.animation_learn
-
+/*
 import agecalabir.android.myjetpackcompose.jetpackcompose.wineash
 import agecalabir.android.myjetpackcompose.ui.theme.Poppins
 import androidx.compose.animation.AnimatedContentTransitionScope
@@ -1407,3 +1407,4 @@ fun SlidingNavigationBar(
         }
     }
 }
+*/

@@ -1,6 +1,6 @@
 package agecalabir.android.myjetpackcompose
 
-import agecalabir.android.myjetpackcompose.room_learning.DevVaultApp
+import agecalabir.android.myjetpackcompose.room_learning.SubTrackApp
 import agecalabir.android.myjetpackcompose.ui.theme.MyJetpackComposeTheme
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -12,74 +12,22 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
-
-       enableEdgeToEdge()
+        enableEdgeToEdge()
 
         setContent {
             MyJetpackComposeTheme {
-                DevVaultApp()
+                SubTrackApp()
             }
         }
     }
 }
+
+
+
+
 /*
 *git add .
 *git commit -m "Navigation Practice"
 *git push origin main
-* */
-/*
-@Composable
-fun CounterScreen(viewModel: CounterViewModel = viewModel()){
-    val currentCount by viewModel.count.collectAsState()
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(Color(0xFFF9F9F9))
-            .padding(16.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Text(
-            text = "ViewModel Counter",
-            fontFamily = Poppins,
-            fontWeight = FontWeight.Bold,
-            color = wineash,
-            fontSize = 20.sp
-        )
-        Spacer(modifier = Modifier.height(16.dp))
-        Text(
-            text = "$currentCount",
-            fontSize = 48.sp,
-            fontWeight = FontWeight.ExtraBold,
-            fontFamily = Poppins,
-            color = wineash
-        )
-        Row{
-        Button(
-            onClick = {viewModel.incrementCount()},
-            colors = ButtonDefaults.buttonColors(containerColor = wineash),
-            shape = RoundedCornerShape(10.dp)
-        ){
-            Text(
-                text = "Increment (+1) ",
-                fontFamily = Poppins,
-                color = Color.White
-            )
-        }
-            Spacer(modifier = Modifier.width(6.dp))
-            Button(
-                onClick = {viewModel.decrementCount()},
-                colors = ButtonDefaults.buttonColors(containerColor = wineash),
-                shape = RoundedCornerShape(10.dp)
-            ) {
-                Text(
-                    text = "Decrement (-1) ",
-                    fontFamily = Poppins,
-                    color = Color.White
-                )
-            }
-        }
-    }
-}
-
+*
 */
