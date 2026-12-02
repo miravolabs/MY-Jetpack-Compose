@@ -17,7 +17,7 @@ configurations.all {
 }
 
 android {
-    namespace = "agecalabir.android.myjetpackcompose"
+    namespace = "com.miravolabs.mycompose"
     compileSdk {
         version = release(37) {
             minorApiLevel = 1
@@ -25,7 +25,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "agecalabir.android.myjetpackcompose"
+        applicationId = "com.miravolabs.mycompose"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
