@@ -62,6 +62,8 @@ import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+// room learning 02/12/2026
+
 
 @Entity(tableName = "scratchpad_table")
 data class ScratchpadEntity(
