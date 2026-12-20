@@ -37,7 +37,7 @@ android {
     buildTypes {
         release {
             optimization {
-                enable = false
+                enable = true
             }
         }
     }
@@ -68,25 +68,25 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
     
     // for material icon
-    implementation("androidx.compose.material:material-icons-extended:1.6.8")
+    implementation("androidx.compose.material:material-icons-extended:1.7.8")
 
     // for nevigation
 
-    implementation("androidx.navigation:navigation-compose:2.8.0")
+    implementation("androidx.navigation:navigation-compose:2.10.2")
 
     // for serialization
 
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // for view model
 
-    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.6")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.11.1")
 
     // Modern Splash Screen API
-    implementation("androidx.core:core-splashscreen:1.0.1")
+    implementation("androidx.core:core-splashscreen:1.2.0")
 
     // Jetpack DataStore Preferences
-    implementation("androidx.datastore:datastore-preferences:1.1.1")
+    implementation("androidx.datastore:datastore-preferences:1.3.0")
 
 
     // room database
@@ -98,9 +98,9 @@ dependencies {
     implementation("androidx.room:room-ktx:$roomVersion")
 
     // Hilt Dependency Injection
-    implementation("com.google.dagger:hilt-android:2.60.1")
-    ksp("com.google.dagger:hilt-android-compiler:2.60.1")
-    implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
+    implementation("com.google.dagger:hilt-android:2.61")
+    ksp("com.google.dagger:hilt-android-compiler:2.61")
+    implementation("androidx.hilt:hilt-navigation-compose:1.4.0")
 
     // ১. Coil 3 Compose (মূল লাইব্রেরি)
     implementation("io.coil-kt.coil3:coil-compose:3.6.3")
@@ -110,7 +110,7 @@ dependencies {
 
     // ৩. (ঐচ্ছিক) যদি GIF বা SVG ছবি লোড করতে চাও:
     implementation("io.coil-kt.coil3:coil-gif:3.6.3")
-    implementation("io.coil-kt.coil3:coil-svg:3.6.3")
+    implementation("io.coil-kt.coil3:coil-svg:3.7.0")
 
     // Ktor Client Dependencies
     val ktorVersion = "3.0.1"
