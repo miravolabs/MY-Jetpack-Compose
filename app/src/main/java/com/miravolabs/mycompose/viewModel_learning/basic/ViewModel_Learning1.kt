@@ -89,7 +89,7 @@ class CounterViewModel : ViewModel(){
     private val _count = MutableStateFlow(0)
     val count: StateFlow<Int> = _count.asStateFlow()
 
-    fun increaseCount() {
+    fun increment(){
         if(canIncrease()){
             _count.update {
                 it + 1
@@ -98,7 +98,7 @@ class CounterViewModel : ViewModel(){
         }
     }
 
-    fun decreaseCount() {
+    fun decrement(){
         if(canDecrease()){
             _count.update {
                 it - 1
@@ -107,7 +107,7 @@ class CounterViewModel : ViewModel(){
         }
     }
 
-    private fun canIncrease(): Boolean {
+    private fun canIncrease() : Boolean {
         return _count.value < maxLimit
     }
 
@@ -124,6 +124,7 @@ class CounterViewModel : ViewModel(){
 fun CounterScreen(
     viewModel: CounterViewModel = viewModel()
 ){
+
     val count by viewModel.count.collectAsStateWithLifecycle()
 
     Column(
@@ -148,7 +149,7 @@ fun CounterScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Button(
-                onClick = { viewModel.increaseCount() },
+                onClick = { viewModel.increment() },
                 shapes = ButtonDefaults.shapes(),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = MaterialTheme.colorScheme.primary,
@@ -164,7 +165,7 @@ fun CounterScreen(
             Spacer(modifier = Modifier.width(10.dp))
 
             Button(
-                onClick = { viewModel.decreaseCount() },
+                onClick = { viewModel.decrement() },
                 shapes = ButtonDefaults.shapes(),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = MaterialTheme.colorScheme.primary,

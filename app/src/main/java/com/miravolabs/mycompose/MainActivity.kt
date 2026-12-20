@@ -6,7 +6,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.miravolabs.mycompose.ui.theme.MyJetpackComposeTheme
-import com.miravolabs.mycompose.viewModel_learning.basic.CounterScreen
+import com.miravolabs.mycompose.viewModel_learning.basic.TextFieldViewModelLearnScreen
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -16,7 +16,7 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             MyJetpackComposeTheme {
-                CounterScreen()
+                TextFieldViewModelLearnScreen()
             }
         }
     }
