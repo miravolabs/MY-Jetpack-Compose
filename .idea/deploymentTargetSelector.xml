@@ -46,7 +46,7 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="MainActivity (1)">
+      <SelectionState runConfigName="AlertDialogWithIconSample">
         <option name="selectionMode" value="DROPDOWN" />
         <DropdownSelection timestamp="2026-11-29T09:54:55.773905800Z">
           <Target type="DEFAULT_BOOT">

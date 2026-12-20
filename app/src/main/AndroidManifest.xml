@@ -55,30 +55,30 @@
             </intent-filter>
         </activity>
 
-        <receiver
-            android:name=".notification_learning.DirectReplyReceiver"
-            android:exported="false" />
+<!--        <receiver-->
+<!--            android:name=".notification_learning.DirectReplyReceiver"-->
+<!--            android:exported="false" />-->
 
-        <service
-            android:name=".screen_overlay_learning.FloatingOverlayService"
-            android:enabled="true"
-            android:exported="false"
-            android:foregroundServiceType="specialUse">
-            <property
-                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="Display floating overlay over other apps" />
-        </service>
+<!--        <service-->
+<!--            android:name=".screen_overlay_learning.FloatingOverlayService"-->
+<!--            android:enabled="true"-->
+<!--            android:exported="false"-->
+<!--            android:foregroundServiceType="specialUse">-->
+<!--            <property-->
+<!--                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"-->
+<!--                android:value="Display floating overlay over other apps" />-->
+<!--        </service>-->
 
         <!-- Production-Ready Live App Tracker Service -->
-        <service
-            android:name=".UsageAccess.FloatingOverlayService"
-            android:enabled="true"
-            android:exported="false"
-            android:foregroundServiceType="specialUse">
-            <property
-                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="Real-time foreground application monitoring overlay" />
-        </service>
+<!--        <service-->
+<!--            android:name=".UsageAccess.FloatingOverlayService"-->
+<!--            android:enabled="true"-->
+<!--            android:exported="false"-->
+<!--            android:foregroundServiceType="specialUse">-->
+<!--            /<property-->
+<!--                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"-->
+<!--                android:value="Real-time foreground application monitoring overlay" />-->
+<!--        </service> -->
     </application>
 
 </manifest>

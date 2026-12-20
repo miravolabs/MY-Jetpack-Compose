@@ -87,7 +87,7 @@ interface ScratchpadDao {
 abstract class ScratchpadDatabase: RoomDatabase() {
     abstract val dao: ScratchpadDao
 
-    companion object{
+    companion object {
         @Volatile
         private var INSTANCE: ScratchpadDatabase? = null
 
@@ -115,7 +115,7 @@ class ScratchpadRepository(private val dao: ScratchpadDao){
     }
 }
 
-sealed interface SaveStatus{
+sealed interface SaveStatus {
     data object Saved: SaveStatus
     data object Typing: SaveStatus
     data object Saving: SaveStatus

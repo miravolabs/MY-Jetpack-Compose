@@ -102,9 +102,15 @@ dependencies {
     ksp("com.google.dagger:hilt-android-compiler:2.60.1")
     implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
 
-    // Coil Dependency
+    // ১. Coil 3 Compose (মূল লাইব্রেরি)
     implementation("io.coil-kt.coil3:coil-compose:3.6.3")
+
+    // ২. ইন্টারনেট থেকে ছবি লোড করার জন্য (Coil 3-তে এটি বাধ্যতামূলক!)
     implementation("io.coil-kt.coil3:coil-network-okhttp:3.6.3")
+
+    // ৩. (ঐচ্ছিক) যদি GIF বা SVG ছবি লোড করতে চাও:
+    implementation("io.coil-kt.coil3:coil-gif:3.6.3")
+    implementation("io.coil-kt.coil3:coil-svg:3.6.3")
 
     // Ktor Client Dependencies
     val ktorVersion = "3.0.1"
@@ -112,4 +118,13 @@ dependencies {
     implementation("io.ktor:ktor-client-cio:$ktorVersion")
     implementation("io.ktor:ktor-client-content-negotiation:$ktorVersion")
     implementation("io.ktor:ktor-serialization-kotlinx-json:$ktorVersion")
+
+    // Media3 Dependencies
+    val media3Version = "1.11.1"
+
+    // Main Engine
+    implementation("androidx.media3:media3-exoplayer:$media3Version")
+
+    // ২. Jetpack Compose UI-এর জন্য (Material 3 রেডিমেড প্লেয়ার ও বাটনসহ)
+    implementation("androidx.media3:media3-ui-compose-material3:$media3Version")
 }

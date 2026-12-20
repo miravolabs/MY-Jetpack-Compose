@@ -1,5 +1,5 @@
-package com.miravolabs.mycompose
-
+package com.miravolabs.mycompose.animation_learn
+/*
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -52,3 +52,5 @@ fun Modifier.shimmerEffect(
 
     this.background(brush)
 }
+
+ */
