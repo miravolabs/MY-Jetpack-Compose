@@ -11,20 +11,18 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.miravolabs.mycompose.ui.theme.PureWhite
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -42,14 +40,6 @@ class TextFieldViewModelLearn: ViewModel() {
     }
 }
 
-val gradientColor = Brush.verticalGradient(
-    colors = listOf(
-        Color(0xFF0F2027),
-        Color(0xFF203A43),
-        Color(0xFF2C5364)
-    )
-)
-
 @Composable
 fun TextFieldViewModelLearnScreen(
     viewModel: TextFieldViewModelLearn = viewModel()
@@ -59,7 +49,7 @@ fun TextFieldViewModelLearnScreen(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(gradientColor)
+            .background(MaterialTheme.colorScheme.background)
             .statusBarsPadding()
             .navigationBarsPadding()
             .padding(20.dp),
@@ -68,7 +58,7 @@ fun TextFieldViewModelLearnScreen(
     ) {
         Text(
             text = "Text Field ViewModel Screen",
-            color = PureWhite,
+            color = MaterialTheme.colorScheme.onPrimary,
             fontSize = 20.sp
         )
 

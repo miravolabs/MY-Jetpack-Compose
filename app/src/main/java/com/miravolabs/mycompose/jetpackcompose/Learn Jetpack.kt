@@ -666,7 +666,7 @@ fun Counter(
 @Preview
 @Composable
 fun MycountScreen(){
-    var count by rememberSaveable { mutableIntStateOf(0)}
+    var count by rememberSaveable { mutableIntStateOf(0) }
     Counter(
         count= count,
         onIncrement = { count++ }
