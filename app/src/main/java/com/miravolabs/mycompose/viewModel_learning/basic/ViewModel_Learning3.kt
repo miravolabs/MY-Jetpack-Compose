@@ -20,7 +20,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.ViewModel
@@ -193,7 +192,7 @@ fun CounterScreen(
     }
 }
 
-@Preview
+//@Preview
 @Composable
 private fun CounterScreenPreview() {
     MyJetpackComposeTheme {
@@ -203,3 +202,47 @@ private fun CounterScreenPreview() {
         )
     }
 }
+/*
+@Composable
+fun myButton(){
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
+            .navigationBarsPadding()
+            .statusBarsPadding()
+            .padding(20.dp),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(
+            text = "Dynamic color app",
+            fontSize = 20.sp,
+            color = MaterialTheme.colorScheme.onBackground
+        )
+
+        Spacer(modifier = Modifier.height(22.dp))
+
+        OutlinedTextField(
+            state = rememberTextFieldState(),
+            lineLimits = TextFieldLineLimits.SingleLine,
+            shape = OutlinedTextFieldDefaults.roundedShape,
+            colors = OutlinedTextFieldDefaults.colors(),
+            labelPosition = TextFieldLabelPosition.Inside(),
+            label = { Text("Text") },
+            modifier = Modifier.fillMaxWidth()
+        )
+
+        Spacer(modifier = Modifier.height(12.dp))
+
+        Button(
+            onClick = {},
+            shapes = ButtonDefaults.shapes(),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(
+                text = "Button"
+            )
+        }
+    }
+}*/

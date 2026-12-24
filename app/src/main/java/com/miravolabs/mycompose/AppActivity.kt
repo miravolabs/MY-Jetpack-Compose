@@ -6,9 +6,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import com.miravolabs.mycompose.ui.theme.MyJetpackComposeTheme
-import com.miravolabs.mycompose.viewModel_learning.basic.CounterScreenRoot
 
-class MainActivity : ComponentActivity() {
+class AppActivity: ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
@@ -16,7 +15,7 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             MyJetpackComposeTheme {
-                CounterScreenRoot()
+
             }
         }
     }

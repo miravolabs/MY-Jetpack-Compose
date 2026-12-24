@@ -44,7 +44,7 @@
         android:usesCleartextTraffic="true">
 
         <activity
-            android:name=".MainActivity"
+            android:name=".AppActivity"
             android:exported="true"
             android:label="My Compose"
             android:theme="@style/Theme.App.Starting"
