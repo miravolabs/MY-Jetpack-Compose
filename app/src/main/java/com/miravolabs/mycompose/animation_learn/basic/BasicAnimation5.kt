@@ -85,3 +85,53 @@ fun BasicAnimation5(){
 
     }
 }
+
+@Composable
+fun BasicAnimation5Steps(){
+    var step by remember { mutableStateOf(1) }
+
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
+            .padding(20.dp),
+        verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Crossfade(
+            targetState = step,
+            animationSpec = tween(durationMillis = 600),
+            label = "stepCrossFade"
+        ) { currentStep ->
+            when(currentStep) {
+                1 -> StepBox(text = "Loading...", color = Color.Gray)
+                2 -> StepBox(text = "Success!", color = Color(0xFF2E7D32))
+                3 -> StepBox(text = "Error!", color =  Color(0xFFC62828))
+                4 -> StepBox(text = "Empty!", color = Color.Magenta)
+            }
+        }
+
+        Spacer(modifier = Modifier.height(30.dp))
+
+        Button(
+            onClick = {
+                step = if (step < 4) step + 1 else 1
+            }
+        ) {
+            Text(text = "Next Step")
+        }
+    }
+}
+
+@Composable
+private fun StepBox(text: String, color: Color){
+    Box(
+        modifier = Modifier
+            .size(160.dp)
+            .clip(RoundedCornerShape(24.dp))
+            .background(color),
+        contentAlignment = Alignment.Center
+    ){
+        Text(text = text, color = Color.White)
+    }
+}
