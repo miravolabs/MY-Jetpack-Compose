@@ -6,16 +6,6 @@ plugins {
     id("com.google.dagger.hilt.android")
 }
 
-configurations.all {
-    resolutionStrategy {
-        force("org.jetbrains.kotlin:kotlin-stdlib:2.2.0")
-        force("org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.2.0")
-        force("org.jetbrains.kotlin:kotlin-stdlib-jdk7:2.2.0")
-        force("org.jetbrains.kotlin:kotlin-reflect:2.2.0")
-        force("org.jetbrains.kotlin:kotlin-parcelize-runtime:2.2.0")
-    }
-}
-
 android {
     namespace = "com.miravolabs.mycompose"
     compileSdk {
